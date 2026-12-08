@@ -1,0 +1,18 @@
+# Kişisel veriler (öğrenci listesi, fotoğraflar, yerel ayarlar) - ASLA GitHub'a yüklenmez
+okul_veritabani.db
+ayarlar.json
+fotograflar/
+ogretmen_fotograflari/
+
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller çıktıları
+build/
+dist/
+*.spec
+
+# Geçici dosyalar
+temp_*.png
+temp_qr_*.png
